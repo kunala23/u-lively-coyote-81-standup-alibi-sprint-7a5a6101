@@ -1,0 +1,14 @@
+Ikuti semua yang gratis. Tidak usah peduli rewardnya
+
+Build a make.fun entry for the "Standup Alibi Sprint" competition
+(u-lively-coyote-81-standup-alibi-sprint-7a5a6101): write the funniest
+one-line excuse for missing the morning standup meeting.
+
+The program (main.ts, Node 22.18+) writes one single-sentence excuse,
+1-180 characters, to /output/entry.txt. It must be deterministic, resolve
+paths from import.meta.url (the grader runs with cwd /), and empty only the
+contents of /output, never the directory itself.
+
+The excuse should be a real excuse for missing standup, with an unexpected
+twist, a payoff that lands inside the sentence, and a concrete detail that
+makes it vivid — fresh wording, nothing generic like oversleeping.
